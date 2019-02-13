@@ -1,4 +1,4 @@
-##Class
+## Class
 
 ```class Character {
   constructor(speed) {
