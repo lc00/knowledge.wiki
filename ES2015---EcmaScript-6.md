@@ -1,6 +1,6 @@
 Class
 
-class Character {
+```class Character {
   constructor(speed) {
     this.speed = speed
   }
@@ -14,3 +14,4 @@ class Character {
     return { this.xPos, this.yPos}
   }
 }
+```
